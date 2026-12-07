@@ -1,8 +1,8 @@
 <template>
-    <div class="relative w-28 h-10 button">
+    <div class="group relative w-28 h-10 button">
         <slot />
         <span
-            v-if="showArrow"
+            v-if="selected"
             class="absolute bottom-8 w-full inset-x-0 flex items-center justify-center"
             style="view-transition-name: nav-button-arrow"
         >
@@ -13,7 +13,7 @@
 
 <script setup lang="ts">
 defineProps({
-    showArrow: {
+    selected: {
         type: Boolean,
         default: false,
     },
@@ -25,4 +25,3 @@ defineProps({
     @apply hidden;
 }
 </style>
-

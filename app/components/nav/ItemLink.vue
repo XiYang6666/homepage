@@ -1,5 +1,5 @@
 <template>
-    <NavButton class="group" :showArrow="isSelected()">
+    <NavButton :selected="isSelected()">
         <NuxtLink v-if="isSelected()" to="/" class="flex items-center justify-center w-full h-full">
             <HoverSwap>
                 <template #default>{{ navItem.name }}</template>
@@ -34,4 +34,3 @@ function isSelected() {
     return true;
 }
 </script>
-

@@ -10,18 +10,18 @@
         "postinstall": "nuxt prepare"
     },
     "dependencies": {
-        "@nuxt/icon": "2.5.1",
-        "markdown-it": "^15.0.2",
-        "nuxt": "^4.5.2",
+        "@nuxt/icon": "2.6.5",
+        "markdown-it": "^15.0.3",
+        "nuxt": "^4.7.1",
         "png-to-ico": "^3.0.2",
-        "sharp": "^0.35.5",
-        "vue": "^3.5.43",
-        "vue-router": "^5.3.1"
+        "sharp": "^0.35.6",
+        "vue": "^3.5.47",
+        "vue-router": "^5.6.1"
     },
     "devDependencies": {
         "@nuxtjs/tailwindcss": "^6.14.0",
         "@tailwindcss/typography": "^0.5.20",
         "@types/markdown-it": "^14.2.0",
-        "prettier": "^3.9.9"
+        "prettier": "^3.10.2"
     }
 }

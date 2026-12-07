@@ -65,4 +65,3 @@ export default defineEventHandler(async (event) => {
 
     return send(event, Buffer.from(cached.buffer, "base64"), "image/png");
 });
-

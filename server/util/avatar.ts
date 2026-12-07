@@ -22,4 +22,3 @@ export async function getAvatarBuffer(size?: number, time?: number): Promise<Buf
     const avatarUrl = getAvatarUrl(size, time);
     return Buffer.from(await $fetch(avatarUrl.toString(), { responseType: "arrayBuffer" }));
 }
-

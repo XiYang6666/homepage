@@ -10,7 +10,8 @@ export default defineEventHandler(async (event) => {
     if (images.length === 0) {
         throw createError({
             statusCode: 500,
-            statusMessage: "No background image available. Configure imageLinks or provide files in public/backgrounds.",
+            statusMessage:
+                "No background image available. Configure imageLinks or provide files in public/backgrounds.",
         });
     }
 
@@ -44,5 +45,8 @@ async function listLocalBackgrounds(): Promise<string[]> {
 }
 
 async function isDirectory(dir: string): Promise<boolean> {
-    return fs.stat(dir).then((stat) => stat.isDirectory()).catch(() => false);
+    return fs
+        .stat(dir)
+        .then((stat) => stat.isDirectory())
+        .catch(() => false);
 }

@@ -21,4 +21,3 @@ export async function getIconBuffer(size?: number, time?: number): Promise<Buffe
         .toBuffer();
     return await pngToIco(pngBuffer);
 }
-

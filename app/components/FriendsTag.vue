@@ -26,4 +26,3 @@ const props = defineProps({
     },
 });
 </script>
-

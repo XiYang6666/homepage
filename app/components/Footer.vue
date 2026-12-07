@@ -16,4 +16,3 @@ footer > span > img {
     @apply h-[0.875rem];
 }
 </style>
-

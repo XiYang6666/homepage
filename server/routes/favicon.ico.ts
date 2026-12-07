@@ -31,4 +31,3 @@ function refreshFavicon() {
         return buffer;
     })().finally(() => (refreshPromise = undefined));
 }
-

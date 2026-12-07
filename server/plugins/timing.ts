@@ -36,4 +36,3 @@ export default defineNitroPlugin((app) => {
         setHeader(event, "Server-Timing", timingHeader);
     });
 });
-

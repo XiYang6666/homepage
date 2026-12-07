@@ -22,4 +22,3 @@
 const config = useRuntimeConfig();
 const hasFormerName = !!config.public.ownerFormerName;
 </script>
-

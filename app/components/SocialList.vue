@@ -18,4 +18,3 @@
 const config = useRuntimeConfig();
 const socials = config.public.socials;
 </script>
-

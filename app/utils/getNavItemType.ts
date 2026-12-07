@@ -6,4 +6,3 @@ export default function (navItem: BaseNavItem): NavItemTypes | void {
     if ("lines" in navItem) return "line";
     return;
 }
-

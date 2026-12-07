@@ -16,4 +16,3 @@ const config = useRuntimeConfig();
 const linkExchange = config.public.linkExchange;
 useHead({ title: "友链" });
 </script>
-

@@ -10,4 +10,3 @@
 const config = useRuntimeConfig();
 const navItems = config.public.links;
 </script>
-

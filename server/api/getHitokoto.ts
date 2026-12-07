@@ -6,4 +6,3 @@ const cacheOpts = { maxAge: config.hitokotoCacheTime, swr: true };
 export default defineCachedEventHandler(async (event) => {
     return await $fetch<HitokotoResult>(config.hitokotoUrl, { timeout: config.apiTimeout });
 }, cacheOpts);
-

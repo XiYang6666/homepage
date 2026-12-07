@@ -55,4 +55,3 @@ useHead({
     ],
 });
 </script>
-

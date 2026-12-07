@@ -15,4 +15,3 @@ const type = getNavItemType(props.navItem);
 const linkNavItem = computed(() => props.navItem as LinkNavItem);
 const lineNavItem = computed(() => props.navItem as LineNavItem);
 </script>
-

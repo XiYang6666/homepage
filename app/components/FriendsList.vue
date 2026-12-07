@@ -15,4 +15,3 @@ const config = useRuntimeConfig();
 
 const friends = config.public.friends;
 </script>
-

@@ -1,10 +1,7 @@
 allowBuilds:
   '@parcel/watcher': true
+  core-js: true
   esbuild: true
   sharp: true
 minimumReleaseAgeExclude:
   - '@nuxt/icon@2.5.1'
-onlyBuiltDependencies:
-  - "@parcel/watcher"
-  - esbuild
-  - sharp
